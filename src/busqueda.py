@@ -9,7 +9,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import f1_score
 from sklearn.model_selection import StratifiedKFold, train_test_split
 
-from src.config import RAIZ
+from config import RAIZ
 
 SEMILLA = 42
 PRUEBA = 0.20

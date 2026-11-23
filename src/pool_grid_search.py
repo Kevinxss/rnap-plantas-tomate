@@ -4,7 +4,7 @@ import csv
 import time
 from multiprocessing import Pool
 
-from src import busqueda
+import busqueda
 
 LISTA_PROCESOS = [1, 2, 4, 8, 12]
 TIEMPOS_CSV = busqueda.TIEMPOS_DIR / "pool_grid_search.csv"
