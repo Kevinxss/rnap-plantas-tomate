@@ -15,7 +15,7 @@ def leer_imagen(ruta):
         ruta = DATA_DIR/ruta
     img = cv2.imread(str(ruta), cv2.IMREAD_COLOR)
     if img is None:
-        raise FileExistsError("No se encontro la imagen")
+        raise FileExistsError(f"No se encontro la imagen: {ruta}")
     return img
 
 
@@ -32,7 +32,8 @@ def mascara_hoja(img):
  
 def preprocesar_imagen(img):
     """Regresa (hsv, gris, mascara) a TAMANO_IMG, todos uint8."""
-    img = cv2.resize(img, TAMANO_IMG, interpolation=cv2.INTER_AREA)
+    if TAMANO_IMG is not None:
+        img = cv2.resize(img, TAMANO_IMG, interpolation=cv2.INTER_AREA)
     hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
     gris = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
     mascara = mascara_hoja(img)
