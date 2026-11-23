@@ -6,7 +6,7 @@ from.preprocesamiento import preprocesar
 
 b_h, b_s, b_v = 16, 8 , 8
 lbp_p, lbp_r = 8,1
-n_caracteristicas = b_h + b_s + b_v + (lbp_p + 2) + 5
+n_caracteristicas = b_h + b_s + b_v + (lbp_p + 2) + 7
 
 def normalizar(hist):
     total = hist.sum()

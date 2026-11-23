@@ -62,6 +62,6 @@ Python · scikit-learn · OpenCV · scikit-image · NumPy · joblib · Matplotli
 
 | Integrante | Responsabilidad |
 |---|---|
-| [Kevin Velazquez Gonzalez] 
-| [Josue David Rodriguez Vezquez] 
+| Kevin Velazquez Gonzalez
+| Josue David Rodriguez Vezquez
 
