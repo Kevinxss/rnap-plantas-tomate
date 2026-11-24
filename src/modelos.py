@@ -62,7 +62,7 @@ def graficar_confusion(objetivo, y_real, y_pred, clases):
     n = len(clases)
     lado = max(4.5, 0.55 * n + 2)
     fig, ax = plt.subplots(figsize=(lado, lado * 0.9))
-    im = ax.imshow(cm, vmin=0, vmax=1)
+    im = ax.imshow(cm, cmap="Blues", vmin=0, vmax=1)
     ax.set_xticks(range(n), clases, rotation=45, ha="right", fontsize=9)
     ax.set_yticks(range(n), clases, fontsize=9)
     ax.set_xlabel("Predicción")
@@ -77,7 +77,8 @@ def graficar_confusion(objetivo, y_real, y_pred, clases):
         borde.set_visible(False)
     fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04).outline.set_visible(False)
     fig.tight_layout()
-    fig.savefig(FIGURAS_DIR / f"confusion_{objetivo}.png", dpi=150)
+    fig.savefig(FIGURAS_DIR / f"confusion_{objetivo}.png", dpi=600)
+    fig.savefig(FIGURAS_DIR / f"confusion_{objetivo}.pdf")
     plt.close(fig)
 
 
