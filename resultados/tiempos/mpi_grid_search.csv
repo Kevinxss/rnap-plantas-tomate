@@ -1,0 +1,2 @@
+procesos,nodos,tareas,repeticion,tiempo_total_s,computo_max_s,computo_min_s,comunicacion_s
+8,2,108,1,767.4359,767.4358,267.4422,0.0001

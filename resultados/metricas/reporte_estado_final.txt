@@ -1,0 +1,10 @@
+Mejores hiperparámetros: {'n_estimators': 200, 'max_depth': None, 'max_features': 'sqrt'}
+
+              precision    recall  f1-score   support
+
+     enfermo      0.974     0.984     0.979      7844
+        sano      0.957     0.930     0.943      3017
+
+    accuracy                          0.969     10861
+   macro avg      0.965     0.957     0.961     10861
+weighted avg      0.969     0.969     0.969     10861
