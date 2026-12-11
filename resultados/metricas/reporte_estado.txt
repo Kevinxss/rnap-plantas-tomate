@@ -1,8 +1,0 @@
-              precision    recall  f1-score   support
-
-     enfermo      0.983     0.972     0.978      7844
-        sano      0.929     0.957     0.943      3017
-
-    accuracy                          0.968     10861
-   macro avg      0.956     0.965     0.960     10861
-weighted avg      0.968     0.968     0.968     10861
