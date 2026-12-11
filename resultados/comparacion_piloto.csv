@@ -1,0 +1,4 @@
+modelo,accuracy,f1_macro,f1_weighted,tiempo_entrenamiento_s,n_test
+cnn_simple,0.5056,0.4605,0.4605,23.3194,180
+resnet18_finetune,0.8056,0.8051,0.8051,51.5232,180
+resnet18_scratch,0.4944,0.4467,0.4467,48.8434,180

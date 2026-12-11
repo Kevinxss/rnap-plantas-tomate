@@ -1,0 +1,13 @@
+{
+  "modelo": "resnet18_scratch",
+  "modo": "piloto",
+  "semilla": 42,
+  "tam_imagen": 128,
+  "learning_rate": 0.001,
+  "mejor_epoca": 2,
+  "accuracy": 0.49444444444444446,
+  "f1_macro": 0.44672909793148424,
+  "f1_weighted": 0.44672909793148424,
+  "tiempo_entrenamiento_s": 48.84337043762207,
+  "n_test": 180
+}

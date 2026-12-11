@@ -1,0 +1,13 @@
+{
+  "modelo": "cnn_simple",
+  "modo": "piloto",
+  "semilla": 42,
+  "tam_imagen": 128,
+  "learning_rate": 0.001,
+  "mejor_epoca": 2,
+  "accuracy": 0.5055555555555555,
+  "f1_macro": 0.4604758608213537,
+  "f1_weighted": 0.46047586082135367,
+  "tiempo_entrenamiento_s": 23.319353818893433,
+  "n_test": 180
+}
