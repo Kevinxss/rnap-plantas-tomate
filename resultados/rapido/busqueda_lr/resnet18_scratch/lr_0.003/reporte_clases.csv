@@ -1,0 +1,14 @@
+,precision,recall,f1-score,support
+Tomato___Bacterial_spot,0.0,0.0,0.0,20.0
+Tomato___Early_blight,0.0,0.0,0.0,20.0
+Tomato___Late_blight,0.08,0.6,0.1411764705882353,20.0
+Tomato___Leaf_Mold,0.0,0.0,0.0,20.0
+Tomato___Septoria_leaf_spot,0.0,0.0,0.0,20.0
+Tomato___Spider_mites Two-spotted_spider_mite,0.0,0.0,0.0,20.0
+Tomato___Target_Spot,0.0,0.0,0.0,20.0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.0,0.0,0.0,20.0
+Tomato___Tomato_mosaic_virus,0.0,0.0,0.0,20.0
+Tomato___healthy,0.08888888888888889,0.2,0.12307692307692308,20.0
+accuracy,0.08,0.08,0.08,0.08
+macro avg,0.01688888888888889,0.08,0.026425339366515838,200.0
+weighted avg,0.01688888888888889,0.08,0.026425339366515838,200.0

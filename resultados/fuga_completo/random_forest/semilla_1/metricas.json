@@ -1,0 +1,15 @@
+{
+  "modelo": "random_forest",
+  "semilla": 1,
+  "hiperparametros": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "max_features": 0.5
+  },
+  "f1_val": 0.8185471394698544,
+  "accuracy": 0.859344894026975,
+  "f1_macro": 0.8136353582702325,
+  "f1_weighted": 0.8598530407551348,
+  "tiempo_entrenamiento_s": 1.5496740341186523,
+  "n_test": 2595
+}

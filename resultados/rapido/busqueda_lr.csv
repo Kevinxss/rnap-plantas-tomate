@@ -1,0 +1,4 @@
+modelo,lr,f1_val,mejor_epoca
+cnn_simple,0.003,0.2454737656088899,2
+resnet18_scratch,0.003,0.05373615674820494,2
+resnet18_finetune,0.001,0.47264324788468776,1

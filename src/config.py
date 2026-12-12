@@ -8,16 +8,13 @@ RAIZ = Path(__file__).resolve().parent.parent
 DATA_DIR = Path(os.environ.get("PLANTVILLAGE_DIR", RAIZ / "data" / "plantvillage"))
 TAMANO_IMG = None  # tamaño para la extracción de rasgos del Random Forest (None = 256x256 original)
 
-DATASET_CSV = RAIZ / "data" / "dataset.csv"          # índice de las 54 305 imágenes (src/indice.py)
-LEAF_MAP = RAIZ / "data" / "leaf-map.json"           # imagen -> hoja física (repo oficial de PlantVillage)
-SPLIT_CSV = RAIZ / "data" / "split_tomate.csv"       # partición principal (por hoja)
-SPLIT_INGENUO_CSV = RAIZ / "data" / "split_tomate_ingenuo.csv"  # partición por imagen (solo para medir la fuga)
-CARACTERISTICAS_TOMATE = RAIZ / "data" / "caracteristicas_tomate.npy"
-CACHE_DIR = RAIZ / "data" / "cache"
+DATASET_CSV = RAIZ / "data" / "dataset.csv"            # índice de las 54 305 imágenes (src/indice.py)
+LEAF_MAP = RAIZ / "data" / "leaf-map.json"             # imagen -> hoja física (repo oficial de PlantVillage)
+PARTICION_CSV = RAIZ / "data" / "particion.csv"        # partición final por hoja (10 clases)
+PARTICION_INGENUA_CSV = RAIZ / "data" / "particion_ingenua.csv"  # por imagen, solo para medir la fuga
+CARACTERISTICAS_TOMATE = RAIZ / "data" / "caracteristicas_tomate.npz"
 
 RESULTADOS = RAIZ / "resultados"
-MODELOS_DIR = RESULTADOS / "modelos"
-FIGURAS_DIR = RESULTADOS / "figuras"
 
 ESPECIE = "Tomato"
 SEMILLA_PARTICION = 42

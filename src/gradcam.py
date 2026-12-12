@@ -123,14 +123,17 @@ def main():
         default="resultados/piloto/resnet18_finetune/semilla_42/modelo.pth"
     )
 
+    parser.add_argument("--csv", default="data/particion_local.csv")
+    parser.add_argument("--salida", default="resultados/gradcam")
+
     args = parser.parse_args()
 
     modelo, checkpoint = cargar_modelo(args.pesos)
 
-    datos = pd.read_csv("data/particion_local.csv")
+    datos = pd.read_csv(args.csv)
     datos = datos[datos.split == "test"]
 
-    salida = Path("resultados/gradcam")
+    salida = Path(args.salida)
     salida.mkdir(parents=True, exist_ok=True)
 
     registros = []

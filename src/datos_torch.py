@@ -72,7 +72,8 @@ def crear_dataloaders(
     batch_size=8,
     tam=128,
     rapido=False,
-    semilla=42
+    semilla=42,
+    num_workers =0 
 ):
     datos = pd.read_csv(csv)
     clases = sorted(datos["clase"].unique())
@@ -102,7 +103,9 @@ def crear_dataloaders(
             dataset,
             batch_size=batch_size,
             shuffle=(split == "train"),
-            num_workers=0,
+            num_workers=num_workers,
+            persistent_workers=num_workers > 0,
+            pin_memory=torch.cuda.is_available(),
             generator=torch.Generator().manual_seed(semilla)
         )
 

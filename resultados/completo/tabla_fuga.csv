@@ -1,0 +1,5 @@
+modelo,particion,mean,std
+random_forest,por hoja (sin fuga),0.7972459961119727,0.0008825780685757308
+random_forest,por imagen (con fuga),0.8165741247888013,0.002605112972023954
+resnet18_finetune,por hoja (sin fuga),0.9842667408947103,0.003226760937540168
+resnet18_finetune,por imagen (con fuga),0.9910949963583633,0.003284649248389592

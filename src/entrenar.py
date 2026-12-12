@@ -82,6 +82,12 @@ def main():
     parser.add_argument("--paciencia", type=int, default=3)
     parser.add_argument("--csv", default="data/particion_local.csv")
     parser.add_argument("--rapido", action="store_true")
+    parser.add_argument("--lr", type=float, default=None,
+                        help="tasa de aprendizaje (por defecto 1e-4 fine-tune, 1e-3 el resto)")
+    parser.add_argument("--salida", default=None,
+                        help="carpeta de resultados (por defecto resultados/<modo>/<modelo>/semilla_<s>)")
+    parser.add_argument("--workers", type=int, default=0,
+                        help="procesos del DataLoader")
 
     args = parser.parse_args()
 
@@ -97,7 +103,8 @@ def main():
         batch_size=args.batch,
         tam=args.tam,
         rapido=args.rapido,
-        semilla=args.semilla
+        semilla=args.semilla,
+        num_workers=args.workers
     )
 
     modelo = crear_modelo(
@@ -107,7 +114,7 @@ def main():
 
     perdida = nn.CrossEntropyLoss()
 
-    lr = 0.0001 if args.modelo == "resnet18_finetune" else 0.001
+    lr = args.lr or (0.0001 if args.modelo == "resnet18_finetune" else 0.001)
 
     optimizador = torch.optim.AdamW(
         modelo.parameters(), lr=lr
@@ -116,7 +123,7 @@ def main():
     modo = "piloto" if args.rapido else "completo"
 
     salida = Path(
-        f"resultados/{modo}/{args.modelo}/semilla_{args.semilla}"
+        args.salida or f"resultados/{modo}/{args.modelo}/semilla_{args.semilla}"
     )
     salida.mkdir(parents=True, exist_ok=True)
 
@@ -200,6 +207,8 @@ def main():
         "tam_imagen": args.tam,
         "learning_rate": lr,
         "mejor_epoca": mejor_epoca,
+        "f1_val": mejor_f1,
+        "epocas_corridas": len(historial),
         "accuracy": accuracy_score(y, pred),
         "f1_macro": f1_score(
             y, pred, average="macro",

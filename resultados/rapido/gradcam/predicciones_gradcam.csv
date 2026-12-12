@@ -1,0 +1,11 @@
+real,prediccion,confianza,correcta,ruta
+Tomato___Bacterial_spot,Tomato___Bacterial_spot,0.9569067358970642,True,Tomato___Bacterial_spot/6b6aeb18-f29a-4e58-bd08-5cd1c2fdd598___GCREC_Bact.Sp 5796.JPG
+Tomato___Early_blight,Tomato___Early_blight,0.9999345541000366,True,Tomato___Early_blight/6c3feee9-23a8-46c4-8ded-5b0ef2e49ff5___RS_Erly.B 9370.JPG
+Tomato___Late_blight,Tomato___Early_blight,0.9999963045120239,False,Tomato___Late_blight/18568211-18d7-453f-84a4-d22e2088ec33___RS_Late.B 5239.JPG
+Tomato___Leaf_Mold,Tomato___Leaf_Mold,0.9718683958053589,True,Tomato___Leaf_Mold/bf120193-9127-4e56-8031-9b0cded8a75d___Crnl_L.Mold 9004.JPG
+Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.9999983310699463,False,Tomato___Septoria_leaf_spot/be419ce9-4bc5-42fb-87c3-ebabb27321af___JR_Sept.L.S 2638.JPG
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Early_blight,1.0,False,Tomato___Spider_mites Two-spotted_spider_mite/aa511e6f-be23-456e-a631-03310c61f8e9___Com.G_SpM_FL 8866.JPG
+Tomato___Target_Spot,Tomato___Early_blight,0.9994781613349915,False,Tomato___Target_Spot/b969f29a-d7bd-4be8-a048-62eee7a5405b___Com.G_TgS_FL 7977.JPG
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.9439952373504639,True,Tomato___Tomato_Yellow_Leaf_Curl_Virus/08c033bd-fbc3-445a-88d1-1863070e52ce___YLCV_GCREC 2872.JPG
+Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.9933738708496094,True,Tomato___Tomato_mosaic_virus/7d961b54-7557-4800-ae6a-00b6945f99c0___PSU_CG 2293.JPG
+Tomato___healthy,Tomato___Early_blight,0.9966448545455933,False,Tomato___healthy/43f6d6f0-be8e-4120-8c86-fad3bcfd5c03___RS_HL 0180.JPG

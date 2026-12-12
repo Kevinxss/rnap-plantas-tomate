@@ -1,0 +1,32 @@
+{
+  "lr_elegido": {
+    "cnn_simple": 0.003,
+    "resnet18_scratch": 0.003,
+    "resnet18_finetune": 0.0001
+  },
+  "comparacion_vs_resnet18_finetune": {
+    "random_forest": {
+      "diferencia_f1": 0.187,
+      "desv_max": 0.0032,
+      "diferencia_mayor_a_2_desv": true
+    },
+    "cnn_simple": {
+      "diferencia_f1": 0.0406,
+      "desv_max": 0.0102,
+      "diferencia_mayor_a_2_desv": true
+    },
+    "resnet18_scratch": {
+      "diferencia_f1": 0.0556,
+      "desv_max": 0.0218,
+      "diferencia_mayor_a_2_desv": true
+    }
+  },
+  "tam": 160,
+  "batch": 64,
+  "semillas": [
+    0,
+    1,
+    2
+  ],
+  "tiempo_total_min": 111.46808292468388
+}

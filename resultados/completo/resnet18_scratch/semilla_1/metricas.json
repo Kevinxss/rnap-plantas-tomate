@@ -1,0 +1,15 @@
+{
+  "modelo": "resnet18_scratch",
+  "modo": "completo",
+  "semilla": 1,
+  "tam_imagen": 160,
+  "learning_rate": 0.003,
+  "mejor_epoca": 17,
+  "f1_val": 0.9485452476265811,
+  "epocas_corridas": 22,
+  "accuracy": 0.9526194144838213,
+  "f1_macro": 0.9435126826453402,
+  "f1_weighted": 0.9530453907541372,
+  "tiempo_entrenamiento_s": 467.60590839385986,
+  "n_test": 2596
+}

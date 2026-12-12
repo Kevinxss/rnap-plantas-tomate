@@ -1,0 +1,15 @@
+{
+  "modelo": "resnet18_finetune",
+  "modo": "completo",
+  "semilla": 0,
+  "tam_imagen": 160,
+  "learning_rate": 0.0001,
+  "mejor_epoca": 6,
+  "f1_val": 0.9840130903630275,
+  "epocas_corridas": 9,
+  "accuracy": 0.9892141756548536,
+  "f1_macro": 0.98744245712903,
+  "f1_weighted": 0.9892188960564197,
+  "tiempo_entrenamiento_s": 214.8650267124176,
+  "n_test": 2596
+}

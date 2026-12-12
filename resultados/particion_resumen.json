@@ -1,0 +1,29 @@
+{
+  "imagenes": 18160,
+  "clases": [
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Spider_mites Two-spotted_spider_mite",
+    "Tomato___Target_Spot",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___Tomato_mosaic_virus",
+    "Tomato___healthy"
+  ],
+  "imagenes_con_mapa_de_hoja": 0.7056718061674009,
+  "hojas_mapeadas": 3205,
+  "fotos_por_hoja_mediana": 4.0,
+  "grupos": 3900,
+  "archivos_duplicados_exactos": 14,
+  "grupos_que_cruzan_particiones": 0,
+  "hojas_partidas_particion_ingenua": 0.7413416536661467,
+  "hojas_partidas_particion_por_grupo": 0.0,
+  "hojas_partidas_si_solo_se_usaran_bloques": 0.014664586583463339,
+  "tamanos": {
+    "train": 12964,
+    "val": 2600,
+    "test": 2596
+  }
+}
