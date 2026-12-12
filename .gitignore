@@ -15,3 +15,6 @@ __pycache__/
 
 # Archivos de Jupyter
 .ipynb_checkpoints/
+# Pesos: solo se sube el modelo final que usa la app
+resultados/**/modelo.pth
+!resultados/completo/resnet18_finetune/semilla_0/modelo.pth
